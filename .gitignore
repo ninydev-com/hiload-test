@@ -1,0 +1,56 @@
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Docker
+.env
+volumes/
+
+# Logs
+**/logs/*.log
+**/*.log
+storage/logs/*.log
+
+# Symfony
+backend-symfony/vendor/
+backend-symfony/var/
+backend-symfony/.env.local
+backend-symfony/.env.local.php
+backend-symfony/.env.tests
+backend-symfony/public/bundles/
+
+# Laravel
+backend-laravel/vendor/
+backend-laravel/.env
+backend-laravel/storage/*.key
+backend-laravel/bootstrap/cache/*
+
+# NestJS
+backend-nestjs/node_modules/
+backend-nestjs/dist/
+backend-nestjs/npm-debug.log
+
+# Spring / Kotlin / Java
+**/build/
+**/.gradle/
+**/out/
+**/bin/
+.gradle/
+build/
+*.class
+*.jar
+*.war
+*.ear
+
+# Ktor
+backend-ktor/build/
+backend-ktor/.gradle/
+
+# k6
+**/summary.json

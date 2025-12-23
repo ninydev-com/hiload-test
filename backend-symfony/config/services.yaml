@@ -1,0 +1,14 @@
+parameters:
+    mock_api_port: '%env(MOCK_API_PORT)%'
+
+services:
+    _defaults:
+        autowire: true
+        autoconfigure: true
+        bind:
+            $mockApiPort: '%mock_api_port%'
+
+    App\:
+        resource: '../src/'
+        exclude:
+            - '../src/Kernel.php'

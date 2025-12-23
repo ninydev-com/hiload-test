@@ -1,0 +1,16 @@
+nelmio_api_doc:
+    documentation:
+        info:
+            title: HiLoad Test Symfony Backend
+            description: Performance comparison backend using Symfony 7
+            version: 1.0.0
+        paths:
+            /execute:
+                get:
+                    summary: Execute load test
+                    responses:
+                        '200':
+                            description: Success
+    areas: # This filters the documented routes
+        path_patterns:
+            - ^/execute

@@ -1,0 +1,7 @@
+vendor/
+.git/
+.env
+.env.local
+.env.*.local
+storage/*.log
+temp/
